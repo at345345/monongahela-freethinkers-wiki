@@ -73,6 +73,21 @@ members find their way in.
 
 ![People talking over coffee](../images/coffee-chat.jpg)
 
+## Not replacing Facebook — complementing it
+
+To be clear: Facebook isn't going anywhere. We'll still post event
+information there — announcements, dates, and details are exactly what
+Facebook is good at, and a lot of people already find us that way.
+
+What Facebook isn't good at is the conversation *between* events. The
+lively back-and-forth, the coordination, the feeling of actually being
+part of something. That's what Discord is for: a place where people can
+talk live, coordinate plans, share ideas, and feel connected — not just
+read a post and scroll on.
+
+Facebook tells people what's happening. Discord is where we actually
+*do* it together.
+
 ## Ground rules
 
 The server runs on the same principles as the group:
