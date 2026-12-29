@@ -1,109 +1,61 @@
-# A Case for a Discord Server
+# Why We’re Starting a Discord Server
 
 *By the Monongahela Freethinkers*
 
-## The problem: secular communities don't bond the way churches do
+## The real challenge for secular groups
 
-The biggest challenge for atheist and secular communities isn't ideas —
-it's belonging. Churches and religious organizations have spent centuries
-building strong bonds and close-knit connections: a shared calendar, a
-shared story, a weekly gathering, a sense that you're part of something
-bigger than yourself. Secular communities rarely have that. We tend to be
-loose networks of individuals who agree on what we *don't* believe, but
-not on how to actually *be* a community.
+The hardest part of building a secular or atheist community isn’t agreeing on ideas. It’s actually feeling like you belong.
 
-The obvious fallback has been Facebook. But Facebook advertises itself as
-a community platform while doing the opposite: people are moving away from
-it in droves after years of broken trust — data scandals, opaque
-moderation, and a feed designed to keep you scrolling, not connecting.
-And the younger generation has largely left it behind entirely.
+Churches have had centuries to figure this out. They give people a built-in rhythm: a weekly gathering, a shared calendar, a reason to check in on each other when life gets hard. Secular groups rarely have that. Most of the time, we end up as a loose collection of people who agree on what we *don’t* believe, without much of a framework for just hanging out and getting to know each other.
 
-Worse, on Facebook we don't own our community. A corporate algorithm
-decides who sees what, which posts rise, and which conversations die.
-Our community's fate is handed to an engagement machine whose incentives
-have nothing to do with ours.
+For a long time, the default answer has been Facebook. It makes sense—a lot of us already have accounts there. But Facebook isn’t built for real community anymore. People have been drifting away from it for years, and younger folks barely touch it. Worse, we don’t actually control what happens there. An algorithm decides which meetup announcements people see and which conversations get buried under ads.
 
 ![Friends laughing together — the kind of bond we're trying to build](../images/community-bond.jpg)
 
-## What we need instead
+## What a Discord server changes
 
-A space we control. A place where the community sets the rules, the
-conversation isn't ranked by an algorithm, and the bond between members
-is built by the members themselves — not by a platform profiting from
-our attention.
+We wanted a place that belongs to us, where we set the rules and nobody’s algorithm is getting in the way. That’s why we’re moving our day-to-day hangout to Discord.
 
-A Discord server is that space.
+If you’ve never used it, think of Discord as a simple, free clubhouse organized into different rooms (called channels). Instead of one chaotic group text or a cluttered social media feed, everything stays in chronological order and easy to find.
 
-## Why a Discord server?
+Here’s what it actually looks like in practice:
 
-A community needs a place to gather. For a group like ours — freethinkers,
-skeptics, secular humanists, and anyone curious about ideas — that place
-should be easy to join, easy to use, and welcoming to both new voices and
-long conversations.
-
-A Discord server gives us exactly that: a permanent, searchable home where
-discussion doesn't disappear when a meetup ends or a thread scrolls away.
-
-## What it gives us
-
-- **A home base.** One link to share, one place to find each other — whether
-  we're planning a meetup, debating an idea, or just swapping links.
-- **Rooms for every topic.** Philosophy, science and skepticism, current
-  events, books and media — each with its own channel, so conversations
-  stay focused and easy to follow.
-- **Async and live.** Post a thought at midnight and get replies by
-  morning. Or hop into a voice channel for a real-time discussion.
-- **Events built in.** Meetups, watch parties, and coffee chats can be
-  announced, scheduled, and RSVP'd to right in the server.
-- **A record.** Good arguments, good links, and good resources stay
-  findable instead of vanishing into inboxes and group chats.
+* **Focused conversations:** Philosophy, science news, local Morgantown chatter, books, and current events each get their own room. You can jump into the topics you like and ignore the rest.
+* **No rush to reply:** Post a thought at midnight and catch up with replies over coffee in the morning. Or hop into a voice chat if you want to talk live.
+* **Easy meetup planning:** Upcoming coffee mornings, hikes, and watch parties live right in the server, with simple RSVPs so nobody has to dig through old emails to find a time or location.
+* **Nothing gets lost:** Good book recommendations, solid links, and helpful resources stay searchable instead of vanishing down a timeline.
 
 ![People in a group discussion](../images/discussion.jpg)
 
-## How it fits our community
+## Low-pressure by design
 
-We're a community built on asking questions, following evidence, and
-treating people with respect. Discord fits that: it's low-pressure,
-self-paced, and lets people lurk, listen, and contribute when they're
-ready. Nobody has to speak at a meetup to be part of the conversation.
+Not everyone wants to speak up in a crowded room, and that’s completely fine. On Discord, you can lurk, read along, and chime in whenever you’re ready. You don’t have to show up to every meetup to be part of the group.
 
-And it complements face-to-face meetups instead of replacing them — the
-server keeps the conversation going between gatherings and helps new
-members find their way in.
+The goal isn’t to replace getting together in person—it’s to keep the momentum going between meetups so we’re actually building friendships, not just seeing each other once a month.
+
+## We’re keeping Facebook too
+
+To be clear, we aren’t shutting down the Facebook page. It’s still a great bulletin board for posting event dates and helping new people in the area find us.
+
+We just need a better spot for everything that happens *between* those posts—the back-and-forth, the coordination, and the casual day-to-day chatting that turns a list of names into an actual community.
+
+**Facebook tells people what’s happening. Discord is where we hang out.**
 
 ![People talking over coffee](../images/coffee-chat.jpg)
 
-## Not replacing Facebook — complementing it
+## A few ground rules
 
-To be clear: Facebook isn't going anywhere. We'll still post event
-information there — announcements, dates, and details are exactly what
-Facebook is good at, and a lot of people already find us that way.
+We’re keeping the rules simple, matching the spirit of the group:
 
-What Facebook isn't good at is the conversation *between* events. The
-lively back-and-forth, the coordination, the feeling of actually being
-part of something. That's what Discord is for: a place where people can
-talk live, coordinate plans, share ideas, and feel connected — not just
-read a post and scroll on.
-
-Facebook tells people what's happening. Discord is where we actually
-*do* it together.
-
-## Ground rules
-
-The server runs on the same principles as the group:
-
-- Be respectful and assume good faith. Critique ideas, never demean people.
-- Follow the evidence. Cite sources, separate fact from opinion, and be
-  willing to change your mind.
-- No spam, scams, or unsolicited promotion.
+* **Be decent and assume good faith.** Disagree with ideas, not people.
+* **Care about what’s true.** Back up your claims, separate opinion from fact, and stay open to changing your mind.
+* **No spam or self-promotion.** We’re here to connect, not get pitched to.
 
 ![A community gathering](../images/gathering.jpg)
 
-## Join us
+## Come say hi
 
-If you're curious about freethinking, skepticism, humanism, or just good
-conversation, come hang out. No prior knowledge required — just bring
-your questions.
+Whether you’ve been part of secular groups for years or you’re just curious and looking for good conversation in Morgantown, you’re welcome here. No background reading required—just bring yourself and your questions.
 
 ---
 

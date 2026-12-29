@@ -7,7 +7,7 @@ Monongahela Freethinkers community.
 
 <!-- Add new articles here: link the file in articles/ with a one-line summary. -->
 
-- [A Case for a Discord Server](articles/a-case-for-a-discord-server.md) — why a Discord server is the right home for our community.
+- [Why We’re Starting a Discord Server](articles/a-case-for-a-discord-server.md) — why Discord is the right home for our community’s day-to-day conversation.
 
 ## Contributing
 
