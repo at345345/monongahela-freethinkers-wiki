@@ -23,6 +23,8 @@ decides who sees what, which posts rise, and which conversations die.
 Our community's fate is handed to an engagement machine whose incentives
 have nothing to do with ours.
 
+![Friends laughing together — the kind of bond we're trying to build](../images/community-bond.jpg)
+
 ## What we need instead
 
 A space we control. A place where the community sets the rules, the
@@ -56,6 +58,8 @@ discussion doesn't disappear when a meetup ends or a thread scrolls away.
 - **A record.** Good arguments, good links, and good resources stay
   findable instead of vanishing into inboxes and group chats.
 
+![People in a group discussion](../images/discussion.jpg)
+
 ## How it fits our community
 
 We're a community built on asking questions, following evidence, and
@@ -67,6 +71,8 @@ And it complements face-to-face meetups instead of replacing them — the
 server keeps the conversation going between gatherings and helps new
 members find their way in.
 
+![People talking over coffee](../images/coffee-chat.jpg)
+
 ## Ground rules
 
 The server runs on the same principles as the group:
@@ -76,8 +82,14 @@ The server runs on the same principles as the group:
   willing to change your mind.
 - No spam, scams, or unsolicited promotion.
 
+![A community gathering](../images/gathering.jpg)
+
 ## Join us
 
 If you're curious about freethinking, skepticism, humanism, or just good
 conversation, come hang out. No prior knowledge required — just bring
 your questions.
+
+---
+
+*Photos: Unsplash.*
