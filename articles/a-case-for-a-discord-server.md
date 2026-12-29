@@ -2,6 +2,36 @@
 
 *By the Monongahela Freethinkers*
 
+## The problem: secular communities don't bond the way churches do
+
+The biggest challenge for atheist and secular communities isn't ideas —
+it's belonging. Churches and religious organizations have spent centuries
+building strong bonds and close-knit connections: a shared calendar, a
+shared story, a weekly gathering, a sense that you're part of something
+bigger than yourself. Secular communities rarely have that. We tend to be
+loose networks of individuals who agree on what we *don't* believe, but
+not on how to actually *be* a community.
+
+The obvious fallback has been Facebook. But Facebook advertises itself as
+a community platform while doing the opposite: people are moving away from
+it in droves after years of broken trust — data scandals, opaque
+moderation, and a feed designed to keep you scrolling, not connecting.
+And the younger generation has largely left it behind entirely.
+
+Worse, on Facebook we don't own our community. A corporate algorithm
+decides who sees what, which posts rise, and which conversations die.
+Our community's fate is handed to an engagement machine whose incentives
+have nothing to do with ours.
+
+## What we need instead
+
+A space we control. A place where the community sets the rules, the
+conversation isn't ranked by an algorithm, and the bond between members
+is built by the members themselves — not by a platform profiting from
+our attention.
+
+A Discord server is that space.
+
 ## Why a Discord server?
 
 A community needs a place to gather. For a group like ours — freethinkers,
